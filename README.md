@@ -1,0 +1,2 @@
+# Zerodha-Clone-Trading-Platform-Dockerized-AWS-Hosted
+A full-stack trading platform replicating the core UI and workflow of Zerodha. The project includes a responsive dashboard with sections like watchlist, market overview, charts, and order interface. It recreates the real trading platform experience by implementing clean UI components, smooth navigation, and a structured frontend architecture. 
